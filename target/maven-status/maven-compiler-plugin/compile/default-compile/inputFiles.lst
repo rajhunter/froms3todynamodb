@@ -1,0 +1,6 @@
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/model/PopulationRow.java
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/controller/IngestController.java
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/Application.java
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/service/S3CsvToDynamoService.java
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/config/AwsConfig.java
+/Users/raj/Documents/dev-2025/aw-csv-s3-db/src/main/java/com/rajdevtechi/model/CsvRecord.java

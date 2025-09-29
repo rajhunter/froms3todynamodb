@@ -1,0 +1,6 @@
+com/rajdevtechi/model/CsvRecord.class
+com/rajdevtechi/controller/IngestController.class
+com/rajdevtechi/service/S3CsvToDynamoService.class
+com/rajdevtechi/Application.class
+com/rajdevtechi/config/AwsConfig.class
+com/rajdevtechi/model/PopulationRow.class

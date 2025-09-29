@@ -1,0 +1,11 @@
+app:
+  aws:
+    region: us-east-1
+  s3:
+    bucket: population-demo-csv-698031349227
+    key: incoming/seed.csv  # <- just the key, no leading slash, no URL
+  dynamodb:
+    table: population_stats
+
+server:
+  port: 9090
